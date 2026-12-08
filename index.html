@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/DanfoOnelogoTRans.png" />
+    <title>DanfoOne — Smarter, More Connected Transportation</title>
+    <meta
+      name="description"
+      content="DanfoOne makes everyday transportation easier, smarter and more connected. Discover transportation, plan journeys and connect with a growing mobility ecosystem."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="DanfoOne" />
+    <meta property="og:title" content="DanfoOne — Smarter, More Connected Transportation" />
+    <meta
+      property="og:description"
+      content="DanfoOne makes everyday transportation easier, smarter and more connected. Discover transportation, plan journeys and connect with a growing mobility ecosystem."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('danfoone-theme');
+          if (t === 'light') document.documentElement.classList.remove('dark');
+          else document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --surface: 255 255 255;
+    --surface-2: 244 246 250;
+    --line: 226 231 240;
+    --text: 15 20 30;
+    --text-muted: 82 92 110;
+  }
+
+  .dark {
+    --surface: 12 14 20;
+    --surface-2: 20 24 36;
+    --line: 40 48 70;
+    --text: 244 246 250;
+    --text-muted: 158 168 188;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-slate-900 antialiased dark:bg-ink-900 dark:text-slate-100;
+    font-feature-settings: 'ss01' on;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  ::selection {
+    @apply bg-gold-400/90 text-ink-950;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl border border-slate-200 bg-white dark:border-white/10 dark:bg-ink-800;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-sm font-semibold text-slate-800 dark:text-slate-200;
+  }
+
+  .field-input {
+    @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 placeholder:text-slate-400
+      focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/25
+      dark:border-white/10 dark:bg-ink-850 dark:text-slate-100 dark:placeholder:text-slate-500
+      dark:focus:border-brand-400 dark:focus:ring-brand-400/25;
+  }
+
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
